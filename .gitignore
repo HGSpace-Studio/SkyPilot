@@ -1,0 +1,12 @@
+# Godot 4 generated / imported cache
+.godot/
+
+# Local export presets and build output
+export_presets.cfg
+build/
+*.translation
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.tmp
